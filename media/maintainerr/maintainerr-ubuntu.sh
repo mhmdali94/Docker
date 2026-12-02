@@ -87,7 +87,7 @@ chown -R 1000:1000 "$SERVICE_DIR/data"
 cat > "$SERVICE_DIR/docker-compose.yml" <<EOF
 services:
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     container_name: maintainerr
     restart: unless-stopped
     user: "1000:1000"
